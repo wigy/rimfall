@@ -1,0 +1,14 @@
+version: 1
+project:
+  name: Rimfall
+  description: A vector tube shooter in old arcade style.
+  icon: |
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#0b0620"/>
+      <path d="M32 6l22.5 13v26L32 58 9.5 45V19zM32 27l4.3 2.500v5L32 37l-4.3-2.500v-5z" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M32 6v21M54.5 19l-18.2 10.500M54.5 45L36.3 34.500M32 58V37M9.5 45l18.2-10.500M9.5 19l18.2 10.5" stroke="#7c3aed" stroke-width="2.5"/>
+      <path d="M32 16.500l13.4 7.700v15.600L32 47.500l-13.4-7.700V24.200z" fill="none" stroke="#e879f9" stroke-width="2"/>
+      <path d="M20 57l12-10 12 10-12-4z" fill="#fde047" stroke="#fde047" stroke-width="2.5" stroke-linejoin="round"/>
+    </svg>
+test:
+  command: npm test
